@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">                                                               
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first HTML page</title>
+    <style>
+        h1{
+            padding:20px;
+            border:2px solid blue;
+        }
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <h1 style="color: #4A70A9;background-color: #EFECE3;">Welcome to Saintgits--HTML page</h1>
+    <h2>Class at North block</h2>
+    <h3>Welcome to Saintgits--HTML page</h3>
+    <h4>Class at North block</h4>
+    <h5>Welcome to Saintgits--HTML page</h5>
+    <h6>Class at North block</h6>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact me</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h2 class="sub-text">Class at North block</h2>
+        <article>
+            <p id="main-para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laudantium rem atque assumenda placeat corrupti dolorem ducimus illo vel, et, impedit vero enim eligendi sequi cumque necessitatibus cupiditate accusamus ea similique.</p>
+
+            <ul>
+                <li>header</li>
+                <li>footer</li>
+                <li>nav</li>
+            </ul>
+
+            <ol>
+                <li>aside</li>
+                <li>main</li>
+                <li>figure</li>
+                <li>article</li>
+            </ol>
+            <figure>
+                <img src="https://t3.ftcdn.net/jpg/06/16/34/92/360_F_616349295_hw3oZYyNeRrz2s1h2n6x5fBLwHUA4Gpw.jpg" alt="" width="500">
+                <figcaption>Beautiful red rose</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-free-photo.jpg" alt="" width="500">
+                <figcaption>Beautiful lotus</figcaption>
+            </figure>
+
+            <article>
+                <h2 class="sub-text">Useful links</h2>
+                <section>
+                    <ul>
+                        <li><a href="https://www.google.com/" target="_blank">Google home page</a></li>
+                    </ul>
+
+                    <a href="https://www.netflix.com/in/"><img src="images/BrandAssets_Logos_02-NSymbol.jpg" alt="" width="500"></a>
+                    
+                </section>
+            </article>
+            <article>
+                <form>
+                    <h3>Registration form</h3>
+                    <div>
+                        <label for="name">Name</label>
+                        <input type="text" id="name"required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="password">Password</label>
+                        <input type="password" id="password">
+                    </div>
+                    <br>
+                    <button type="submit">Submit</button>
+                    <br>
+                    <br>
+                    <label for="Department">Choose a department:</label>
+                    <select name="department" id="department">
+                        <option value="ER">ER</option>
+                        <option value="CS">CS</option>
+                        <option value="EC">EC</option>
+                        <option value="RB">RB</option>
+                    </select>
+                    <fieldset>
+                        <legend>T-shirt size:</legend>
+                        <p>
+                            <input type="radio" id="size-s"
+                            name="tshirt-size" value="s">
+                            <label for="size-s">S</label>                                            
+                        </p>
+                        <p>
+                            <input type="radio" id="size-m"
+                            name="tshirt-size" value="m">
+                            <label for="size-m">M</label> 
+                        </p>
+                        <p>
+                            <input type="radio" id="size-m"
+                            name="tshirt-size" value="m">
+                            <label for="size-m">M</label> 
+                        </p>
+                        <p>
+                            <input type="radio" id="size-l"
+                            name="tshirt-size" value="l">
+                            <label for="size-l">L</label> 
+                        </p>
+                        <p>
+                            <input type="radio" id="size-xl"
+                            name="tshirt-size" value="xl">
+                            <label for="size-xl">XL</label> 
+                        </p>
+                        <p>
+                            <input type="radio" id="size-xxl"
+                            name="tshirt-size" value="xxl">
+                            <label for="size-xxl">XXL</label> 
+                        </p>
+                    </fieldset>
+                </form>
+            </article>
+    </main>
+</body>
+</html>

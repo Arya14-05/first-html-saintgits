@@ -1,0 +1,51 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+:root{
+    --color-primary:#C2E2FA;
+    --color-text:#001BB7;
+}
+body{
+    font-family: "Inter", sans-serif;
+}
+h1{
+    margin-bottom: 20px;
+}
+
+.sub-text{
+    text-decoration:underline;
+    font-style:italic;
+    text-align:center;
+    color:yellowgreen;
+
+}
+#main-para{
+    line-height: 1.7;
+    font-size: 24px;
+}
+
+ul li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+
+ol li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+img{
+    border-radius: 55%;
+}
+nav ul{
+    display: flex;
+    flex-direction:row;
+    gap: 40px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration-style: none;
+    color:var(--color-text);
+}
